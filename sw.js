@@ -6,7 +6,7 @@
 // own cache, and the new worker waits until the page asks it to take over ("A new version is ready", Reload). Nothing
 // reloads by itself.
 
-const VERSION = 'eb65adac9dc8473732e0efe11b8d3f1ea8ee3b65';
+const VERSION = '3a7ebd4883a20eb11a4a69b7e341ac6854e513a5';
 const CACHE = `mosaic-creator-${VERSION}`;
 const APP = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 
